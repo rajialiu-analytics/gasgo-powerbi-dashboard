@@ -5,7 +5,7 @@ Power BI dashboard analyzing LPG sales, delivery performance, cylinder safety, c
 ## Business Problem
 GasGo delivers cooking gas cylinders to households and businesses, collects empty cylinders, and allows cash, transfer and part-payment. Management needs to track revenue against target, late deliveries, cylinder loss and expiry risk, customer churn and outstanding debt.
 
-##Tools Used
+## Tools Used
 - Power BI
     - Power Query
     - Data Modeling
@@ -28,4 +28,4 @@ Star schema with fact tables for orders, payments and cylinder movement, connect
 - Cylinder Loss Rate
 - Churned Customers
 
-##Key Insights
+## Key Insights
