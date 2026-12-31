@@ -1,6 +1,17 @@
 #  GasGo Nigeria - Power BI Business Performance Dashboard
 
 Power BI dashboard analyzing LPG sales, delivery performance, cylinder safety, customer churn and debt for GasGo Nigeria.
+## Dashboard Preview
+### Executive Summary
+<img width="982" height="550" alt="Executive" src="https://github.com/user-attachments/assets/7ddbdc13-6c5e-4a41-875d-b062ff40dece" />
+### Hub Summary
+<img width="1135" height="366" alt="Hub Summary" src="https://github.com/user-attachments/assets/b224e313-c57b-487d-a5b1-b8d6bb55839a" />
+### Cylinder Loss & Safety
+<img width="971" height="547" alt="Cylinder Loss Safty" src="https://github.com/user-attachments/assets/c928a4b8-60e8-46c8-bf1f-3335fa1df2cf" />
+### Rider Performance
+<img width="541" height="448" alt="Rider Performance" src="https://github.com/user-attachments/assets/34e1ab8b-b51b-42b0-a197-28fe7272794c" />
+### Customer Churn & Debt
+<img width="971" height="535" alt="Customer Churn   Debt" src="https://github.com/user-attachments/assets/c15d728e-e433-45fb-802f-afb0d93c1b51" />
 
 ## Business Problem
 GasGo delivers cooking gas cylinders to households and businesses, collects empty cylinders, and allows cash, transfer and part-payment. Management needs to track revenue against target, late deliveries, cylinder loss and expiry risk, customer churn and outstanding debt.
