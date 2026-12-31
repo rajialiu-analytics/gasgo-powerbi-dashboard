@@ -4,8 +4,10 @@ Power BI dashboard analyzing LPG sales, delivery performance, cylinder safety, c
 ## Dashboard Preview
 ### Executive Summary
 <img width="982" height="550" alt="Executive" src="https://github.com/user-attachments/assets/7ddbdc13-6c5e-4a41-875d-b062ff40dece" />
+
 ### Hub Summary
 <img width="1135" height="366" alt="Hub Summary" src="https://github.com/user-attachments/assets/b224e313-c57b-487d-a5b1-b8d6bb55839a" />
+
 ### Cylinder Loss & Safety
 
 <img width="971" height="547" alt="Cylinder Loss Safty" src="https://github.com/user-attachments/assets/c928a4b8-60e8-46c8-bf1f-3335fa1df2cf" />
@@ -16,7 +18,9 @@ Power BI dashboard analyzing LPG sales, delivery performance, cylinder safety, c
 
 ### Customer Churn & Debt
 <img width="971" height="535" alt="Customer Churn   Debt" src="https://github.com/user-attachments/assets/c15d728e-e433-45fb-802f-afb0d93c1b51" />
+
 ### Recommendations and next steps
+
 <img width="803" height="390" alt="Recomendations and next steps" src="https://github.com/user-attachments/assets/c1ebbc3b-6c79-403f-a424-6edb353c43fd" />
 
 
@@ -47,3 +51,8 @@ Star schema with fact tables for orders, payments and cylinder movement, connect
 - Churned Customers
 
 ## Key Insights
+- Total revenue was NGN114.6M, with NGN106.9M collected and NGN7.7M still outstanding as debt.
+- Overall target achievement was 7.2%, while cash collection rate reached 93.3%.
+- Cylinder loss rate was 1.2%, with expired and loss cylinders concentrated in specific hubs.
+- Late deliveries were driven by a small group of riders, showing a routing and workload problem.
+- Debt and customer inactivity were concentrated among a few customer types and top debtors. 
